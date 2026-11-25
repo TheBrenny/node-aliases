@@ -70,5 +70,7 @@
     "zen": "Opens the VSCode Zen profile (minimal VSCode)",
     "gg": "Alias to 'git graph'",
     "http": "Alias to 'wsl http'",
-    "ansible": "Alias to 'wsl ansible', all 'ansible-*' commands are also aliased"
+    "ansible": "Alias to 'wsl ansible', all 'ansible-*' commands are also aliased",
+    "head": "Wraps 'bat' with the ability to get the head of a file",
+    "tail": "Wraps 'bat' with the ability to get the tail of a file"
 }

@@ -1,1 +1,1 @@
-Get-Command $args
+(Get-Command $args).Source

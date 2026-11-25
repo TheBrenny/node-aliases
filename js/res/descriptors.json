@@ -1,6 +1,7 @@
 {
     "alert": "Creates a toast notifcation alert",
     "alias": "Creates, edits, or lists aliases",
+    "bao": "Wrapper around `docker compose exec` to interact with the Bao pods",
     "base64": "Converts strings between ascii and base64",
     "cat": "Alias to 'bat'",
     "cdp": "CD to ~\\MySpace\\Programming",

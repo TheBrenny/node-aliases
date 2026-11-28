@@ -6,8 +6,6 @@
     "cat": "Alias to 'bat'",
     "cdp": "CD to ~\\MySpace\\Programming",
     "celar": "Alias to 'cls'",
-    "cheat": "Alias to 'wsl cht.sh'",
-    "cheatsh": "Alias to 'wsl cht.sh'",
     "clear": "Alias to 'cls'",
     "cp": "Alias to 'copy'",
     "dig": "Alias to 'wsl dig'",

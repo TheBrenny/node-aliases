@@ -1,0 +1,1 @@
+@wsl "/usr/local/bin/kirictl" %*

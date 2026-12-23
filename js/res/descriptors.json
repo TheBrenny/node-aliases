@@ -29,6 +29,7 @@
     "jscuk": "Alias to 'jsuck'",
     "jsuck": "A cheat sheet for quick JS things",
     "keypad": "Converts words into phone numbers",
+    "kirictl": "Alias to 'wsl kirictl'",
     "ln": "Alias to 'mklink'",
     "ls": "Alias to 'Get-ChildItem'",
     "math": "Runs the arguments as a JS command - be careful!",

@@ -1,1 +1,1 @@
-. nodeterm.ps1
+. nodeterm.ps1 @args
